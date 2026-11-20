@@ -880,7 +880,7 @@
         "https://aperiodic.io/llms.txt"
       ],
       "checked": "2026-11-10",
-      "note": "Free: every metric for 2025 on BTC, ETH, SOL and 10 RWA perps, 1,000 requests a day, personal licence (checked 2026-11-10); $199 to $1,499/month billed yearly ($249 to $1,899 monthly); Pro, Prime, Prime Commercial and Prime + Raw self-serve; 5 years on Pro, full history on Prime, Prime Commercial and Prime + Raw, monthly or yearly ($499, $999 and $1,899 month to month); API rate limits high on Pro, none on the Prime plans; Pro covers 15 of 19 metric datasets, Prime all 19; real-time WebSocket stream on every plan; Institutional adds an SLA, Kafka, S3 and custom delivery; raw L2 order book: not offered yet; personal licence on Pro and Prime, commercial licence on Prime Commercial and Prime + Raw; raw data on Prime + Raw"
+      "note": "Free: every metric for Q3 2026 on BTC, ETH, SOL and 10 RWA perps in hourly to daily bars, 1,000 requests a day, personal licence (checked 2026-11-18); $199 to $1,499/month billed yearly ($249 to $1,899 monthly); Pro, Prime, Prime Commercial and Prime + Raw self-serve; 5 years on Pro, full history on Prime, Prime Commercial and Prime + Raw, monthly or yearly ($499, $999 and $1,899 month to month); API rate limits high on Pro, none on the Prime plans; Pro covers 15 of 19 metric datasets, Prime all 19; real-time WebSocket stream on every plan; Institutional adds an SLA, Kafka, S3 and custom delivery; raw L2 order book: not offered yet; personal licence on Pro and Prime, commercial licence on Prime Commercial and Prime + Raw; raw data on Prime + Raw"
     },
     {
       "id": "aperiodic-home",
@@ -8306,7 +8306,7 @@
       "vendor": "aperiodic",
       "criterion": "entry-plan",
       "status": "fact",
-      "value": "Free: all 19 metric datasets for 2025 on BTC, ETH, SOL and 10 RWA perps, 1m to 1d, 1,000 requests a day, personal licence. Pro: 15 of 19 datasets on every perp, 5 years of history",
+      "value": "Free: all 19 metric datasets for Q3 2026 on BTC, ETH, SOL and 10 RWA perps, 1h to 1d, 1,000 requests a day, personal licence. Pro: 15 of 19 datasets on every perp, 5 years of history",
       "sources": [
         "aperiodic-pricing"
       ],
