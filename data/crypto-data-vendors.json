@@ -1,7 +1,7 @@
 {
   "title": "Crypto market data vendors compared",
   "compiled": "2026-07-28",
-  "updated": "2026-11-10",
+  "updated": "2026-12-17",
   "contact": "info@aperiodic.io",
   "publisher": "Aperiodic",
   "disclosure": "Built by Aperiodic, which is one of the columns, so this is not an independent review. Nobody is ranked. Facts come from each vendor’s own public pages, with the date they were checked; rows marked judgement are opinion.",
@@ -877,8 +877,8 @@
         "https://aperiodic.io/pricing",
         "https://aperiodic.io/llms.txt"
       ],
-      "checked": "2026-11-10",
-      "note": "Free: every metric for Q3 2026 on BTC, ETH, SOL and 10 RWA perps in hourly to daily bars, 1,000 requests a day, personal licence (checked 2026-11-18); $199 to $799/month billed yearly ($249 to $999 monthly); Pro, Prime and Desk self-serve; 5 years on Pro, full history on Prime and Desk, monthly or yearly ($499 and $999 month to month); API rate limits high on Pro, none on the Prime plans; Pro covers 15 of 19 metric datasets, Prime all 19; real-time WebSocket stream on every plan; Institutional adds an SLA, Kafka, S3 and custom delivery; personal licence on Pro and Prime, commercial licence on Desk"
+      "checked": "2026-12-17",
+      "note": "Free: every metric for Q3 2026 on BTC, ETH, SOL and 10 RWA perps in hourly to daily bars, 1,000 requests a day, personal licence (checked 2026-11-18); $199 to $799/month billed yearly ($249 to $999 monthly); Pro, Prime and Desk self-serve; 5 years on Pro and full history on Prime and Desk billed yearly, the last 12 months billed monthly; API rate limits high on Pro, none on the Prime plans; Pro covers 15 of 19 metric datasets, Prime all 19; real-time WebSocket stream on every plan; Institutional adds an SLA, Kafka, S3 and custom delivery; personal licence on Pro and Prime, commercial licence on Desk"
     },
     {
       "id": "aperiodic-home",
@@ -9128,12 +9128,12 @@
     {
       "vendor": "aperiodic",
       "criterion": "monthly-full-history",
-      "status": "yes",
-      "value": "Yes, Prime ($499/month) and Desk ($999/month) include full history billed month to month",
+      "status": "no",
+      "value": "No, monthly billing includes the last 12 months of history; full history on Prime and Desk, and 5 years on Pro, need yearly billing",
       "sources": [
         "aperiodic-pricing"
       ],
-      "checked": "2026-11-05"
+      "checked": "2026-12-17"
     },
     {
       "vendor": "coinapi",
@@ -9279,6 +9279,11 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-17",
+      "vendor": "aperiodic",
+      "change": "Aperiodic: monthly billing now includes the last 12 months of history on Pro, Prime and Desk; Pro's 5 years and the full history on Prime and Desk need yearly billing. Subscriptions started before 21 December 2026 keep their history."
+    },
     {
       "date": "2026-12-14",
       "vendor": "aperiodic",
